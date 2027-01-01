@@ -15,7 +15,7 @@ This repository documents a hands-on Cryptography lab focused on deploying and i
 
 ---
 
-## Part I — Running a Private Ethereum Network
+## Part I - Running a Private Ethereum Network
 
 ### 1.1 Create `genesis.json`
 
@@ -64,7 +64,7 @@ Verified the initial block height inside the console:
 
 ---
 
-## Part II — Creating Accounts and Mining Tokens
+## Part II - Creating Accounts and Mining Tokens
 
 ### 2.1 Create Accounts
 
@@ -108,11 +108,11 @@ After mining reached block `125`, stopped the miner and checked the accumulated 
 625000000000000000000
 ```
 
-*(625 ETH in Wei — 5 ETH block reward × 125 blocks mined.)*
+*(625 ETH in Wei, from 5 ETH block reward × 125 blocks mined.)*
 
 ---
 
-## Part III — Creating Transactions and Mining into Blocks
+## Part III - Creating Transactions and Mining into Blocks
 
 ### 3.1 Unlock Sender Account and Submit Transaction
 
@@ -168,4 +168,4 @@ Converted account balances from Wei to Ether to inspect the final state:
 * **Genesis Configuration:** Defining chain parameters, consensus rules, and initial state with `genesis.json`.
 * **Keystore Management:** Generating ECDSA key pairs protected by passphrases via `personal.newAccount()`.
 * **Proof-of-Work Mining:** DAG generation, thread allocation, and canonical chain block sealing via Ethash.
-* **Transaction Lifecycle:** Account unlocking, submitting signed transactions, inspecting `txpool.content`, and mining transactions into blocks.
+* **Transaction Lifecycle:** Account unlocking, submitting signed transactions, inspecting `txpool.content`, and mining transactions into blo
